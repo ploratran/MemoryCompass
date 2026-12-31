@@ -1,0 +1,12 @@
+# ninja log v5
+3	160	1798565405068537087	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	b72970665ae5498
+160	270	1798565405167988279	/Users/ploratran/Developer/Memory Compass/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/Debug/278115d5/obj/arm64-v8a/libswappywrapper.so	af53c714394640a
+0	627	1798565405534099969	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	78334addd4530dfe
+1	630	1798565405533804510	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	7d34498832a5ffdc
+0	632	1798565405541046926	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	a7d75370d295aae5
+1	636	1798565405543656967	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	2151bbd1c789d43d
+0	643	1798565405553353424	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	138eaede1222455b
+2	668	1798565405577465837	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	5fb1b6878ae33cfb
+1	702	1798565405612113706	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	eeab0da32f14e97e
+0	717	1798565405624668412	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	c12ecebcf39ef6a7
+717	763	1798565405672946946	/Users/ploratran/Developer/Memory Compass/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/Debug/278115d5/obj/arm64-v8a/libgame.so	c16f944eec291c8d

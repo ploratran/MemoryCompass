@@ -1,0 +1,57 @@
+{
+    "version": 1,
+    "name": "MemoryCompassInputActions",
+    "maps": [
+        {
+            "name": "SpatialAnchors",
+            "id": "eb812e26-72a4-4064-9da0-910cded55ffc",
+            "actions": [
+                {
+                    "name": "CreateAnchor",
+                    "type": "Button",
+                    "id": "ba09318a-4820-43b0-b8e5-ee238d80f12a",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                },
+                {
+                    "name": "LoadAnchors",
+                    "type": "Button",
+                    "id": "9286a962-71fc-4500-8d67-223491c32109",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "491dc78d-4529-4a80-90cd-317db1c36623",
+                    "path": "<QuestTouchPlusController>{RightHand}/primaryButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "CreateAnchor",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "68bc9695-9ee7-48a0-8bdf-d312e0e3a9a0",
+                    "path": "<QuestTouchPlusController>{RightHand}/secondaryButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "LoadAnchors",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
